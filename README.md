@@ -1,5 +1,13 @@
 # React + Vite
 
+## ShopSmart AI with Google Gemini
+
+Create a Gemini API key in [Google AI Studio](https://aistudio.google.com/apikey). Add `GEMINI_API_KEY` and optionally `GEMINI_MODEL` to your existing `.env` file. See `.env.example` for the variable names. The default model is `gemini-3.5-flash-lite`.
+
+Run `npm run server` and `npm run dev` in separate terminals. Restart the server after changing `.env`. The Vite development server forwards `/api` requests to the backend on port 8787.
+
+Gemini has its own usage limits and pricing. See [Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing) for current availability and costs.
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
